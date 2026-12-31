@@ -1,0 +1,20 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Voice Chess</title><link rel="stylesheet" href="style.css"></head><body>
+<h1>Voice Chess</h1>
+<div id="lamp"><b id="state">IDLE</b><span id="msg">Tap “Start mic”, then say a move like “pawn to E4”.</span></div>
+<div id="heard"></div>
+<div id="board"></div>
+<div id="info"></div><div id="caps"></div>
+<nav><button id="mic">Start mic</button><button id="new">New game</button><button id="restart">Restart</button><button id="undo">Undo</button><button id="resign">Resign</button><button id="flip">Flip</button><button id="rep">Repeat</button><button id="retry" hidden>Retry engine</button></nav>
+<fieldset>
+<label>Difficulty <select id="level"><option value="0,1">Beginner</option><option value="4,4">Easy</option><option value="8,8" selected>Medium</option><option value="14,12">Hard</option><option value="20,0">Strong</option></select></label>
+<label>Thinking time <select id="time"><option value="300">0.3 s</option><option value="1000" selected>1 s</option><option value="3000">3 s</option></select></label>
+<label>You play <select id="side"><option value="w">White</option><option value="b">Black</option></select></label>
+<label>Tap promotion <select id="promo"><option value="q">Queen</option><option value="r">Rook</option><option value="b">Bishop</option><option value="n">Knight</option></select></label>
+<label>Show legal moves <input type="checkbox" id="legal"></label>
+<label>Spoken replies <input type="checkbox" id="voiceOn" checked></label>
+<label>Voice <select id="voice"></select></label>
+<label>Speed <input type="range" id="rate" min="0.6" max="1.6" step="0.1" value="1"></label>
+<label>Volume <input type="range" id="vol" min="0" max="1" step="0.1" value="1"></label>
+</fieldset>
+<ol id="hist"></ol>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/chess.js/0.10.3/chess.min.js"></script><script src="script.js"></script></body></html>
